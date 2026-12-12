@@ -13,7 +13,7 @@ training data ends, takes the exact answer from the SEC's XBRL data, and asks ea
 3. **With a lookup tool.** The model can pull reported values from the SEC's data and has to pick the right
    one: the right quarter, not year-to-date, the right end date.
 
-The questions refresh every week, so the benchmark can't leak into training data, and nobody labels
+The questions refresh with each run (monthly), so the benchmark can't leak into training data, and nobody labels
 answers by hand: every expected value is the number the company itself tagged in its filing.
 
 ## Results
@@ -46,6 +46,12 @@ Only the lookup tool gets correct answers.
 | Qwen3 8B, local | 94% | 63/67 | 13/13 | 12/13 | 10/11 |
 | Mistral 7B, local | 52% | 40/67 | 9/13 | 5/13 | 0/11 |
 | Llama 3.2 3B, local | 49% | 43/67 | 8/13 | 0/13 | 0/11 |
+
+**November rerun (local models only):** 120 new questions from 15 different companies filed November 1–30.
+The pattern held. Asked plainly, Mistral, Qwen3 and Llama put a wrong number on 98%, 85% and 83% of answers.
+With "don't know" allowed, they said it 98–100% of the time, though Llama still made up 2%. With the lookup tool:
+Qwen3 90%, Llama 57%, Mistral 42%. Llama said Apple had $101.34B in cash; the 10-K says $36.30B.
+Full table: [`results/2026-11-30/leaderboard.md`](results/2026-11-30/leaderboard.md).
 
 Full table: [`results/2026-10-31/leaderboard.md`](results/2026-10-31/leaderboard.md). Every answer, tool call
 and grade: [`results/2026-10-31/records/`](results/2026-10-31/records/).

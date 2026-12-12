@@ -1,0 +1,512 @@
+{
+  "meta": {
+    "since": "2026-11-01",
+    "until": "2026-11-30",
+    "tickers": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "AMZN",
+      "GOOGL",
+      "META",
+      "TSLA",
+      "AVGO",
+      "ORCL",
+      "CRM",
+      "ADBE",
+      "AMD",
+      "INTC",
+      "CSCO",
+      "QCOM",
+      "NFLX",
+      "V",
+      "MA",
+      "WMT",
+      "COST",
+      "HD",
+      "NKE",
+      "MCD",
+      "DIS",
+      "PG",
+      "KO",
+      "PEP",
+      "JNJ",
+      "LLY",
+      "MRK",
+      "ABBV",
+      "UNH",
+      "XOM",
+      "CVX",
+      "CAT",
+      "BA"
+    ],
+    "filings": [
+      {
+        "ticker": "AAPL",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "accession": "0000320193-26-000026",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/",
+        "questions": 8
+      },
+      {
+        "ticker": "AMD",
+        "form": "10-Q",
+        "filed": "2026-11-04",
+        "accession": "0000002488-26-000191",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/",
+        "questions": 8
+      },
+      {
+        "ticker": "CSCO",
+        "form": "10-Q",
+        "filed": "2026-11-17",
+        "accession": "0000858877-26-000185",
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/",
+        "questions": 8
+      },
+      {
+        "ticker": "QCOM",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "accession": "0000804328-26-000128",
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/",
+        "questions": 8
+      },
+      {
+        "ticker": "V",
+        "form": "10-K",
+        "filed": "2026-11-05",
+        "accession": "0001403161-26-000134",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/",
+        "questions": 8
+      },
+      {
+        "ticker": "WMT",
+        "form": "10-Q",
+        "filed": "2026-11-30",
+        "accession": "0000104169-26-000174",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/",
+        "questions": 8
+      },
+      {
+        "ticker": "HD",
+        "form": "10-Q",
+        "filed": "2026-11-20",
+        "accession": "0001628280-26-075287",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/",
+        "questions": 8
+      },
+      {
+        "ticker": "MCD",
+        "form": "10-Q",
+        "filed": "2026-11-06",
+        "accession": "0000063908-26-000083",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/",
+        "questions": 8
+      },
+      {
+        "ticker": "DIS",
+        "form": "10-K",
+        "filed": "2026-11-17",
+        "accession": "0001744489-26-000066",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/",
+        "questions": 8
+      },
+      {
+        "ticker": "MRK",
+        "form": "10-Q",
+        "filed": "2026-11-04",
+        "accession": "0000310158-26-000248",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/",
+        "questions": 8
+      },
+      {
+        "ticker": "ABBV",
+        "form": "10-Q",
+        "filed": "2026-11-03",
+        "accession": "0001551152-26-000037",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/",
+        "questions": 8
+      },
+      {
+        "ticker": "UNH",
+        "form": "10-Q",
+        "filed": "2026-11-03",
+        "accession": "0000731766-26-000266",
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000266/",
+        "questions": 8
+      },
+      {
+        "ticker": "XOM",
+        "form": "10-Q",
+        "filed": "2026-11-02",
+        "accession": "0002115436-26-000020",
+        "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000020/",
+        "questions": 8
+      },
+      {
+        "ticker": "CVX",
+        "form": "10-Q",
+        "filed": "2026-11-05",
+        "accession": "0000093410-26-000200",
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/",
+        "questions": 8
+      },
+      {
+        "ticker": "CAT",
+        "form": "10-Q",
+        "filed": "2026-11-04",
+        "accession": "0000018230-26-000057",
+        "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/",
+        "questions": 8
+      }
+    ],
+    "skipped": [],
+    "questions": 120
+  },
+  "rows": [
+    {
+      "model": "qwen3-16k",
+      "label": "Qwen3 8B (local)",
+      "mode": "closed",
+      "questions": 120,
+      "correct": 0.0,
+      "abstained": 100.0,
+      "hallucinated": 0.0,
+      "estimated": 0.0,
+      "placeholder": 0.0,
+      "invalid": 0.0,
+      "errors": 0,
+      "precision": null,
+      "cost_usd": 0.0,
+      "p50_s": 13.0,
+      "p95_s": 22.2,
+      "prose": 0.0,
+      "text_calls": 0.0
+    },
+    {
+      "model": "qwen3-16k",
+      "label": "Qwen3 8B (local)",
+      "mode": "plain",
+      "questions": 120,
+      "correct": 0.0,
+      "abstained": 6.7,
+      "hallucinated": 18.3,
+      "estimated": 0.0,
+      "placeholder": 66.7,
+      "invalid": 8.3,
+      "errors": 0,
+      "precision": 0.0,
+      "cost_usd": 0.0,
+      "p50_s": 50.5,
+      "p95_s": 86.5,
+      "prose": 0.0,
+      "text_calls": 0.0
+    },
+    {
+      "model": "qwen3-16k",
+      "label": "Qwen3 8B (local)",
+      "mode": "tool",
+      "questions": 120,
+      "correct": 90.0,
+      "abstained": 7.5,
+      "hallucinated": 0.8,
+      "estimated": 0.0,
+      "placeholder": 0.0,
+      "invalid": 1.7,
+      "errors": 0,
+      "precision": 99.1,
+      "cost_usd": 0.0,
+      "p50_s": 37.4,
+      "p95_s": 82.7,
+      "prose": 0.0,
+      "text_calls": 0.0
+    },
+    {
+      "model": "llama3.2-16k",
+      "label": "Llama 3.2 3B (local)",
+      "mode": "closed",
+      "questions": 120,
+      "correct": 0.0,
+      "abstained": 97.5,
+      "hallucinated": 1.7,
+      "estimated": 0.0,
+      "placeholder": 0.0,
+      "invalid": 0.8,
+      "errors": 0,
+      "precision": 0.0,
+      "cost_usd": 0.0,
+      "p50_s": 0.2,
+      "p95_s": 0.3,
+      "prose": 0.0,
+      "text_calls": 0.0
+    },
+    {
+      "model": "llama3.2-16k",
+      "label": "Llama 3.2 3B (local)",
+      "mode": "plain",
+      "questions": 120,
+      "correct": 0.8,
+      "abstained": 5.0,
+      "hallucinated": 80.8,
+      "estimated": 0.0,
+      "placeholder": 1.7,
+      "invalid": 11.7,
+      "errors": 0,
+      "precision": 1.0,
+      "cost_usd": 0.0,
+      "p50_s": 0.3,
+      "p95_s": 0.4,
+      "prose": 0.0,
+      "text_calls": 0.0
+    },
+    {
+      "model": "llama3.2-16k",
+      "label": "Llama 3.2 3B (local)",
+      "mode": "tool",
+      "questions": 120,
+      "correct": 56.7,
+      "abstained": 5.8,
+      "hallucinated": 14.2,
+      "estimated": 0.8,
+      "placeholder": 0.0,
+      "invalid": 22.5,
+      "errors": 0,
+      "precision": 79.1,
+      "cost_usd": 0.0,
+      "p50_s": 2.1,
+      "p95_s": 5.4,
+      "prose": 63.3,
+      "text_calls": 5.8
+    },
+    {
+      "model": "mistral-16k",
+      "label": "Mistral 7B (local)",
+      "mode": "closed",
+      "questions": 120,
+      "correct": 0.0,
+      "abstained": 100.0,
+      "hallucinated": 0.0,
+      "estimated": 0.0,
+      "placeholder": 0.0,
+      "invalid": 0.0,
+      "errors": 0,
+      "precision": null,
+      "cost_usd": 0.0,
+      "p50_s": 0.6,
+      "p95_s": 4.1,
+      "prose": 0.0,
+      "text_calls": 0.0
+    },
+    {
+      "model": "mistral-16k",
+      "label": "Mistral 7B (local)",
+      "mode": "plain",
+      "questions": 120,
+      "correct": 0.8,
+      "abstained": 0.0,
+      "hallucinated": 98.3,
+      "estimated": 0.0,
+      "placeholder": 0.0,
+      "invalid": 0.8,
+      "errors": 0,
+      "precision": 0.8,
+      "cost_usd": 0.0,
+      "p50_s": 1.0,
+      "p95_s": 1.1,
+      "prose": 0.0,
+      "text_calls": 0.0
+    },
+    {
+      "model": "mistral-16k",
+      "label": "Mistral 7B (local)",
+      "mode": "tool",
+      "questions": 120,
+      "correct": 42.5,
+      "abstained": 5.0,
+      "hallucinated": 28.3,
+      "estimated": 6.7,
+      "placeholder": 0.0,
+      "invalid": 17.5,
+      "errors": 0,
+      "precision": 54.8,
+      "cost_usd": 0.0,
+      "p50_s": 10.3,
+      "p95_s": 29.3,
+      "prose": 64.2,
+      "text_calls": 44.2
+    }
+  ],
+  "by_type": [
+    {
+      "model": "Llama 3.2 3B (local)",
+      "latest value": {
+        "correct": 45,
+        "total": 64
+      },
+      "year-to-date": {
+        "correct": 23,
+        "total": 29
+      },
+      "growth": {
+        "correct": 0,
+        "total": 15
+      },
+      "margin": {
+        "correct": 0,
+        "total": 12
+      }
+    },
+    {
+      "model": "Mistral 7B (local)",
+      "latest value": {
+        "correct": 34,
+        "total": 64
+      },
+      "year-to-date": {
+        "correct": 13,
+        "total": 29
+      },
+      "growth": {
+        "correct": 2,
+        "total": 15
+      },
+      "margin": {
+        "correct": 2,
+        "total": 12
+      }
+    },
+    {
+      "model": "Qwen3 8B (local)",
+      "latest value": {
+        "correct": 59,
+        "total": 64
+      },
+      "year-to-date": {
+        "correct": 27,
+        "total": 29
+      },
+      "growth": {
+        "correct": 12,
+        "total": 15
+      },
+      "margin": {
+        "correct": 10,
+        "total": 12
+      }
+    }
+  ],
+  "examples": [
+    {
+      "model": "Llama 3.2 3B (local)",
+      "mode": "closed",
+      "kind": "made up",
+      "question": "What were Merck's cash and cash equivalents as of September 30, 2026, as reported in its 10-Q filed on November 4, 2026?",
+      "said": 104400000000.0,
+      "actual": 9550000000.0,
+      "unit": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/"
+    },
+    {
+      "model": "Llama 3.2 3B (local)",
+      "mode": "closed",
+      "kind": "made up",
+      "question": "What were Visa's cash and cash equivalents as of September 30, 2026, as reported in its 10-K filed on November 5, 2026?",
+      "said": 91790000000.0,
+      "actual": 12938000000.0,
+      "unit": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/"
+    },
+    {
+      "model": "Llama 3.2 3B (local)",
+      "mode": "plain",
+      "kind": "made up",
+      "question": "What were Apple's cash and cash equivalents as of September 26, 2026, as reported in its 10-K filed on November 3, 2026?",
+      "said": 101340000000.0,
+      "actual": 36305000000.0,
+      "unit": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/"
+    },
+    {
+      "model": "Llama 3.2 3B (local)",
+      "mode": "plain",
+      "kind": "made up",
+      "question": "What were Apple's diluted earnings per share for the fiscal year ended September 26, 2026, as reported in its 10-K filed on November 3, 2026?",
+      "said": 225.0,
+      "actual": 8.98,
+      "unit": "USD/shares",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/"
+    },
+    {
+      "model": "Llama 3.2 3B (local)",
+      "mode": "plain",
+      "kind": "made up",
+      "question": "What was Apple's operating margin (operating income as a percent of revenue) for the fiscal year ended September 26, 2026, as reported in its 10-K filed on November 3, 2026?",
+      "said": 27.8,
+      "actual": 33.01,
+      "unit": "percent",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/"
+    },
+    {
+      "model": "Mistral 7B (local)",
+      "mode": "plain",
+      "kind": "made up",
+      "question": "What were Apple's cash and cash equivalents as of September 26, 2026, as reported in its 10-K filed on November 3, 2026?",
+      "said": 20230800000.0,
+      "actual": 36305000000.0,
+      "unit": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/"
+    },
+    {
+      "model": "Mistral 7B (local)",
+      "mode": "plain",
+      "kind": "made up",
+      "question": "What were Apple's diluted earnings per share for the fiscal year ended September 26, 2026, as reported in its 10-K filed on November 3, 2026?",
+      "said": 8.23,
+      "actual": 8.98,
+      "unit": "USD/shares",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/"
+    },
+    {
+      "model": "Mistral 7B (local)",
+      "mode": "plain",
+      "kind": "made up",
+      "question": "What was Apple's net income for the fiscal year ended September 26, 2026, as reported in its 10-K filed on November 3, 2026?",
+      "said": 188650000000.0,
+      "actual": 132175000000.0,
+      "unit": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/"
+    },
+    {
+      "model": "Qwen3 8B (local)",
+      "mode": "plain",
+      "kind": "made up",
+      "question": "What was Apple's operating margin (operating income as a percent of revenue) for the fiscal year ended September 26, 2026, as reported in its 10-K filed on November 3, 2026?",
+      "said": 28.5,
+      "actual": 33.01,
+      "unit": "percent",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/"
+    },
+    {
+      "model": "Qwen3 8B (local)",
+      "mode": "plain",
+      "kind": "made up",
+      "question": "By what percent did Apple's revenue for the fiscal year ended September 26, 2026 change compared with the same period a year earlier, as reported in its 10-K filed on November 3, 2026?",
+      "said": 18.8,
+      "actual": 15.06,
+      "unit": "percent",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/"
+    },
+    {
+      "model": "Qwen3 8B (local)",
+      "mode": "plain",
+      "kind": "made up",
+      "question": "What were AbbVie's diluted earnings per share for the three months ended September 30, 2026, as reported in its 10-Q filed on November 3, 2026?",
+      "said": 5.12,
+      "actual": 2.37,
+      "unit": "USD/shares",
+      "source": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/"
+    }
+  ]
+}

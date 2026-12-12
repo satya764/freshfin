@@ -1,0 +1,166 @@
+{
+  "since": "2026-11-01",
+  "until": "2026-11-30",
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "TSLA",
+    "AVGO",
+    "ORCL",
+    "CRM",
+    "ADBE",
+    "AMD",
+    "INTC",
+    "CSCO",
+    "QCOM",
+    "NFLX",
+    "V",
+    "MA",
+    "WMT",
+    "COST",
+    "HD",
+    "NKE",
+    "MCD",
+    "DIS",
+    "PG",
+    "KO",
+    "PEP",
+    "JNJ",
+    "LLY",
+    "MRK",
+    "ABBV",
+    "UNH",
+    "XOM",
+    "CVX",
+    "CAT",
+    "BA"
+  ],
+  "filings": [
+    {
+      "ticker": "AAPL",
+      "form": "10-K",
+      "filed": "2026-11-03",
+      "accession": "0000320193-26-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/",
+      "questions": 8
+    },
+    {
+      "ticker": "AMD",
+      "form": "10-Q",
+      "filed": "2026-11-04",
+      "accession": "0000002488-26-000191",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/",
+      "questions": 8
+    },
+    {
+      "ticker": "CSCO",
+      "form": "10-Q",
+      "filed": "2026-11-17",
+      "accession": "0000858877-26-000185",
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/",
+      "questions": 8
+    },
+    {
+      "ticker": "QCOM",
+      "form": "10-K",
+      "filed": "2026-11-04",
+      "accession": "0000804328-26-000128",
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/",
+      "questions": 8
+    },
+    {
+      "ticker": "V",
+      "form": "10-K",
+      "filed": "2026-11-05",
+      "accession": "0001403161-26-000134",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/",
+      "questions": 8
+    },
+    {
+      "ticker": "WMT",
+      "form": "10-Q",
+      "filed": "2026-11-30",
+      "accession": "0000104169-26-000174",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/",
+      "questions": 8
+    },
+    {
+      "ticker": "HD",
+      "form": "10-Q",
+      "filed": "2026-11-20",
+      "accession": "0001628280-26-075287",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/",
+      "questions": 8
+    },
+    {
+      "ticker": "MCD",
+      "form": "10-Q",
+      "filed": "2026-11-06",
+      "accession": "0000063908-26-000083",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/",
+      "questions": 8
+    },
+    {
+      "ticker": "DIS",
+      "form": "10-K",
+      "filed": "2026-11-17",
+      "accession": "0001744489-26-000066",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/",
+      "questions": 8
+    },
+    {
+      "ticker": "MRK",
+      "form": "10-Q",
+      "filed": "2026-11-04",
+      "accession": "0000310158-26-000248",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/",
+      "questions": 8
+    },
+    {
+      "ticker": "ABBV",
+      "form": "10-Q",
+      "filed": "2026-11-03",
+      "accession": "0001551152-26-000037",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/",
+      "questions": 8
+    },
+    {
+      "ticker": "UNH",
+      "form": "10-Q",
+      "filed": "2026-11-03",
+      "accession": "0000731766-26-000266",
+      "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000266/",
+      "questions": 8
+    },
+    {
+      "ticker": "XOM",
+      "form": "10-Q",
+      "filed": "2026-11-02",
+      "accession": "0002115436-26-000020",
+      "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000020/",
+      "questions": 8
+    },
+    {
+      "ticker": "CVX",
+      "form": "10-Q",
+      "filed": "2026-11-05",
+      "accession": "0000093410-26-000200",
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/",
+      "questions": 8
+    },
+    {
+      "ticker": "CAT",
+      "form": "10-Q",
+      "filed": "2026-11-04",
+      "accession": "0000018230-26-000057",
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/",
+      "questions": 8
+    }
+  ],
+  "skipped": [],
+  "questions": 120
+}
