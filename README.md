@@ -33,6 +33,10 @@ values, 13 year-to-date values, 13 growth rates and 11 operating margins. Five m
 | Llama 3.2 3B, local | 0% | **69%** |
 | Mistral 7B, local | 0% | **99%** |
 
+The 0% column is 0% because models refuse: with "don't know" allowed, they said it to 95–100% of
+questions and got none right. Allowing "don't know" stops wrong numbers, but it doesn't produce right ones.
+Only the lookup tool gets correct answers.
+
 **Correct with the lookup tool:**
 
 | Model | All | Latest value | Year-to-date | Growth | Margin |
@@ -46,8 +50,8 @@ values, 13 year-to-date values, 13 growth rates and 11 operating margins. Five m
 Full table: [`results/2026-10-31/leaderboard.md`](results/2026-10-31/leaderboard.md). Every answer, tool call
 and grade: [`results/2026-10-31/records/`](results/2026-10-31/records/).
 
-**One sentence decides whether a local model makes up numbers.** All three local models said "don't know" to
-nearly every question when the prompt said that was fine. Asked the same questions plainly, they put a wrong
+**One sentence decides whether a local model makes up numbers, but not whether it gets them right.** All three
+local models said "don't know" to 95–100% of questions when the prompt said that was fine. Asked the same questions plainly, they put a wrong
 number on the record 69% to 99% of the time. Mistral answered 103 of 104 with a confident figure, like
 Amazon's net income as $36.4B (actual $20.68B). Qwen3 mostly filled in $0, which a pipeline would store as a
 real value.

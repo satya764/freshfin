@@ -91,3 +91,11 @@ def test_headline_names_the_biggest_jump():
     title, sub = headline_text([closed, plain])
     assert title == "One sentence decides whether AI makes up numbers."
     assert "Qwen" in sub and "86%" in sub and "0%" in sub
+    assert "\"don't know\" 100%" in sub  # the 0% comes from refusing, so the headline says so
+
+
+def test_cards_show_dont_know_rate():
+    from freshfin.report import cards_html
+
+    closed = Row("q", "Qwen", "closed", 78, 0, 100, 0, 0, 0, 0, 0, None, 0.0, 1.0, 2.0)
+    assert "<b>100%</b>" in cards_html([closed])

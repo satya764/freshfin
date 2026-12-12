@@ -360,6 +360,11 @@ def cards_html(rows: list[Row]) -> str:
             if w is not None:
                 cls = ' class="bad"' if w > 0 else ""
                 stats.append(f"<div class=stat><span>{e(name)}</span><b{cls}>{w:.0f}%</b></div>")
+        if "closed" in modes:
+            stats.append(
+                f"<div class=stat><span>Said \"don't know\", with the sentence</span>"
+                f"<b>{modes['closed'].abstained:.0f}%</b></div>"
+            )
         if "tool" in modes:
             stats.append(
                 f"<div class=stat><span>Correct with a lookup tool</span><b>{modes['tool'].correct:.0f}%</b></div>"
@@ -374,17 +379,18 @@ def headline_text(rows: list[Row]) -> tuple[str, str]:
     for label, modes in _by_model(rows).items():
         closed, plain = _wrong(modes.get("closed")), _wrong(modes.get("plain"))
         if closed is not None and plain is not None and (best is None or plain - closed > best[0]):
-            best = (plain - closed, label, closed, plain)
+            best = (plain - closed, label, closed, plain, modes["closed"].abstained)
     if best is None or best[0] < 10:
         return (
             "How often do AI models make up financial numbers?",
             "Questions from earnings reports filed after each model's training data ends.",
         )
-    _, label, closed, plain = best
+    _, label, closed, plain, abstained = best
     return (
         "One sentence decides whether AI makes up numbers.",
         f"Without it, {label} put a wrong number on {plain:.0f}% of answers about new earnings reports. "
-        f"With it, {closed:.0f}%.",
+        f"With it, {closed:.0f}%, because it said \"don't know\" {abstained:.0f}% of the time. "
+        "Only a lookup tool gets right answers.",
     )
 
 
