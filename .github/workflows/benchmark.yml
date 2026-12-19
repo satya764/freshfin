@@ -1,6 +1,6 @@
 name: Benchmark
 
-# Runs on demand, and every Monday once the repo variable FRESHFIN_SCHEDULE is set to "on".
+# Runs on demand, and on the 1st of each month once the repo variable FRESHFIN_SCHEDULE is set to "on".
 # Needs the repo variable SEC_USER_AGENT ("Name email") and the secret ANTHROPIC_API_KEY.
 # Each run costs about a dollar with the default budget below.
 
@@ -17,7 +17,7 @@ on:
         description: "Budget per model and mode, USD"
         default: "0.50"
   schedule:
-    - cron: "17 14 * * 1"
+    - cron: "17 14 1 * *"
 
 permissions:
   contents: write
